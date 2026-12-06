@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>検索エンジン接続テスト | 検証用サイト</title>
+  <meta name="description" content="検索エンジンの所有権確認とAPI接続を試すための、独立した小さな検証用サイトです。">
+  <link rel="canonical" href="https://wata825hour-ctrl.github.io/seo-api-test/">
+  
+  <link rel="stylesheet" href="/seo-api-test/assets/site.css">
+</head>
+<body>
+  <header class="top"><a class="brand" href="/seo-api-test/">INDEX LAB <span>検証用サイト</span></a><span class="label">PUBLIC TEST PAGES</span></header>
+  <main>
+    <section class="intro">
+      <p class="eyebrow">検索エンジンの記録を、少数のページで確かめる。</p>
+      <h1>接続確認のための<br>小さなテストサイト。</h1>
+      <p class="lead">このサイトは、所有権の確認とGoogle・BingのAPI接続を検証するための公開ページです。実際の事業サイトや顧客の情報は含みません。</p>
+      <a class="button" href="/seo-api-test/normal/">通常ページを開く</a>
+    </section>
+    <section class="cases" aria-labelledby="cases-title">
+      <div class="section-title"><h2 id="cases-title">確認できるページ</h2><p>ページの状態と、検索エンジン側の記録を分けて確認します。</p></div>
+      <a class="case" href="/seo-api-test/normal/"><span class="case-number">01</span><div><h3>通常ページ</h3><p>本文を取得できる、正常な公開ページです。</p></div><span class="pill">HTTP 200</span></a>
+      <a class="case" href="/seo-api-test/noindex/"><span class="case-number">02</span><div><h3>掲載を制限するページ</h3><p>閲覧できますが、検索結果への掲載を制限する指定があります。</p></div><span class="pill amber">noindex</span></a>
+      <a class="case" href="/seo-api-test/missing-check/"><span class="case-number">03</span><div><h3>存在しないURL</h3><p>見つからないページの応答を確認します。</p></div><span class="pill">HTTP 404</span></a>
+    </section>
+    <aside class="note"><h2>公開ページと検索エンジンの記録は別です</h2><p>公開した直後には、検索エンジン側に巡回や登録の記録がまだないことがあります。APIへの接続成功だけで、検索結果への掲載を保証するものではありません。</p></aside>
+  </main>
+  <footer>INDEX LAB · 接続・所有権確認用の検証サイト</footer>
+</body>
+</html>
